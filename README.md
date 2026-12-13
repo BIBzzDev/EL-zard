@@ -1,115 +1,115 @@
-# EL-zard — PT Jagat Digital Indonesia
+# EL-zard
 
-**Company Website and Digital Product Catalog Built with Laravel**
+**Website Perusahaan dan Katalog Produk Digital Berbasis Laravel**
 
-EL-zard is a Laravel-based company website developed for **PT Jagat Digital Indonesia**. The project provides a platform to introduce the company, display digital products and services, present product details, and receive customer inquiries through a contact form.
+EL-zard adalah website perusahaan berbasis Laravel yang dikembangkan sebagai platform digital untuk **EL-zard Digital**. Proyek ini menyediakan sarana untuk memperkenalkan perusahaan, menampilkan katalog produk dan layanan digital, menyajikan informasi detail produk, serta menerima pertanyaan dan permintaan dari pelanggan melalui formulir kontak.
 
-The application is built with Laravel and PHP, with a database-backed contact message system.
+Aplikasi ini dibangun menggunakan Laravel dan PHP, serta dilengkapi dengan sistem penyimpanan pesan kontak yang terintegrasi dengan database.
 
 ---
 
-## Project Overview
+## Gambaran Umum Proyek
 
-EL-zard is designed to serve as the company's digital presence and product information platform.
+EL-zard dirancang sebagai identitas digital perusahaan sekaligus platform informasi produk dan layanan.
 
-The application provides several main pages:
+Aplikasi ini menyediakan beberapa halaman utama:
 
-- Company homepage.
-- Digital product catalog.
-- Product detail page.
-- Contact form for customer inquiries.
-- Database storage for submitted contact messages.
+- Halaman beranda perusahaan.
+- Katalog produk digital.
+- Halaman detail produk.
+- Formulir kontak untuk pertanyaan pelanggan.
+- Penyimpanan pesan kontak ke dalam database.
 
-The project was migrated from a static HTML website into a Laravel application to provide a more organized backend structure and database integration.
+Proyek ini merupakan pengembangan dari website HTML statis menjadi aplikasi Laravel untuk menyediakan struktur backend yang lebih terorganisasi serta mendukung integrasi database.
 
-## Main Features
+## Fitur Utama
 
-### 1. Company Homepage
+### 1. Halaman Beranda
 
-The homepage serves as the main introduction to PT Jagat Digital Indonesia.
+Halaman beranda berfungsi sebagai halaman utama yang memperkenalkan EL-zard Digital kepada pengunjung.
 
-It provides visitors with information about the company and access to the available website sections.
+Halaman ini menyediakan informasi perusahaan serta navigasi menuju berbagai bagian website.
 
-Route:
+Rute:
 
 ```text
 /
 ```
 
-### 2. Digital Product Catalog
+### 2. Katalog Produk Digital
 
-The product catalog displays the digital products and services offered by the company.
+Halaman katalog menampilkan berbagai produk dan layanan digital yang ditawarkan oleh perusahaan.
 
-Route:
+Rute:
 
 ```text
 /produk
 ```
 
-### 3. Product Detail
+### 3. Detail Produk
 
-Visitors can access individual product information through the product detail page.
+Pengunjung dapat melihat informasi lebih lengkap mengenai setiap produk melalui halaman detail produk.
 
-Example:
+Contoh:
 
 ```text
 /produk-detail?id=company-profile
 ```
 
-The `id` query parameter identifies the product whose details should be displayed.
+Parameter `id` pada URL digunakan untuk mengidentifikasi produk yang ingin ditampilkan.
 
-### 4. Contact Form
+### 4. Formulir Kontak
 
-The application provides a contact form for visitors who want to contact the company.
+Aplikasi menyediakan formulir kontak bagi pengunjung yang ingin menghubungi perusahaan.
 
-The form accepts:
+Formulir menerima beberapa data berikut:
 
-| Field | Description |
+| Kolom | Keterangan |
 |---|---|
-| `name` | Customer name |
-| `email` | Customer email address |
-| `phone` | Optional phone number |
-| `need` | Type of service or requirement |
-| `message` | Customer inquiry |
+| `name` | Nama pelanggan |
+| `email` | Alamat email pelanggan |
+| `phone` | Nomor telepon (opsional) |
+| `need` | Jenis layanan atau kebutuhan |
+| `message` | Pesan atau pertanyaan pelanggan |
 
-Submitted messages are validated and stored in the `contact_messages` database table.
+Pesan yang dikirim akan divalidasi terlebih dahulu sebelum disimpan ke dalam tabel database `contact_messages`.
 
-After successful submission, the visitor is redirected to the homepage with a success message.
+Setelah berhasil dikirim, pengunjung akan diarahkan kembali ke halaman beranda dengan notifikasi keberhasilan.
 
 ---
 
-## Technology Stack
+## Teknologi yang Digunakan
 
-| Technology | Purpose |
+| Teknologi | Kegunaan |
 |---|---|
-| PHP 8.3+ | Backend programming language |
-| Laravel 13 | Web application framework |
-| Composer 2 | PHP dependency management |
-| SQLite | Default database |
-| Eloquent ORM | Database interaction |
-| Blade | Laravel templating system |
-| HTML | Page structure |
-| CSS | Website styling |
-| JavaScript | Client-side interactions |
+| PHP 8.3+ | Bahasa pemrograman backend |
+| Laravel 13 | Framework pengembangan aplikasi web |
+| Composer 2 | Manajemen dependensi PHP |
+| SQLite | Database bawaan |
+| Eloquent ORM | Pengelolaan interaksi database |
+| Blade | Sistem template Laravel |
+| HTML | Struktur halaman website |
+| CSS | Pengaturan tampilan website |
+| JavaScript | Interaksi pada sisi klien |
 
-The project uses Laravel's standard application structure and Composer-based dependency management.
+Proyek ini menggunakan struktur standar aplikasi Laravel dan sistem manajemen dependensi berbasis Composer.
 
 ---
 
-## System Requirements
+## Persyaratan Sistem
 
-Before installing EL-zard, make sure your environment meets these requirements:
+Sebelum menginstal EL-zard, pastikan lingkungan pengembangan memenuhi persyaratan berikut:
 
-| Requirement | Minimum |
+| Persyaratan | Minimum |
 |---|---|
-| PHP | 8.3 or newer |
-| Composer | Version 2 |
+| PHP | 8.3 atau lebih baru |
+| Composer | Versi 2 |
 | Laravel | 13.x |
-| PHP Extensions | Required Laravel extensions |
-| Database | SQLite or MySQL |
-| Web Browser | Modern browser |
+| PHP Extensions | Ekstensi yang dibutuhkan Laravel |
+| Database | SQLite atau MySQL |
+| Web Browser | Browser modern |
 
-Required PHP extensions include:
+Ekstensi PHP yang diperlukan meliputi:
 
 - Ctype
 - cURL
@@ -124,13 +124,13 @@ Required PHP extensions include:
 - Session
 - Tokenizer
 - XML
-- SQLite support (`sqlite3` and `pdo_sqlite`) when using SQLite.
+- Dukungan SQLite (`sqlite3` dan `pdo_sqlite`) apabila menggunakan SQLite.
 
 ---
 
-## Project Structure
+## Struktur Proyek
 
-The repository follows the Laravel application architecture.
+Repository ini menggunakan arsitektur aplikasi Laravel.
 
 ```text
 EL-zard/
@@ -169,159 +169,159 @@ EL-zard/
 └── README.md
 ```
 
-### Directory and File Explanation
+### Penjelasan Direktori dan File
 
 #### `app/`
 
-Contains the main application logic, including controllers and Eloquent models.
+Berisi logika utama aplikasi, termasuk controller dan model Eloquent.
 
 **`app/Http/Controllers/`**
 
-Contains controllers responsible for handling incoming HTTP requests.
+Berisi controller yang bertanggung jawab menangani HTTP request yang masuk.
 
-`ContactController.php` handles contact form submissions, validates the submitted data, and saves the message to the database.
+File `ContactController.php` digunakan untuk menangani pengiriman formulir kontak, memvalidasi data yang dikirim, dan menyimpan pesan ke database.
 
 **`app/Models/`**
 
-Contains Eloquent models used to interact with database tables.
+Berisi model Eloquent yang digunakan untuk berinteraksi dengan tabel database.
 
-`ContactMessage.php` represents the contact message data model and defines the mass-assignable fields.
+File `ContactMessage.php` merepresentasikan model data pesan kontak dan menentukan kolom yang dapat diisi secara massal.
 
 #### `bootstrap/`
 
-Contains Laravel application bootstrapping files.
+Berisi file bootstrap aplikasi Laravel.
 
-This directory is responsible for initializing the application and preparing its framework components.
+Direktori ini bertanggung jawab menginisialisasi aplikasi dan mempersiapkan komponen framework.
 
 #### `config/`
 
-Contains application configuration files, including database, application, session, and other Laravel settings.
+Berisi berbagai file konfigurasi aplikasi, termasuk konfigurasi database, aplikasi, session, dan pengaturan Laravel lainnya.
 
 #### `database/`
 
-Contains database-related resources such as migrations, factories, seeders, and the SQLite database file when SQLite is used.
+Berisi berbagai kebutuhan database seperti migration, factory, seeder, serta file database SQLite apabila menggunakan SQLite.
 
 #### `public/`
 
-The public web root of the application.
+Merupakan direktori utama yang dapat diakses secara publik melalui web server.
 
-Static assets such as CSS, JavaScript, images, and other publicly accessible files are served from this directory.
+File statis seperti CSS, JavaScript, gambar, dan aset publik lainnya disajikan melalui direktori ini.
 
 #### `resources/views/`
 
-Contains Blade view templates used to render the website pages.
+Berisi template tampilan Blade yang digunakan untuk menampilkan halaman website.
 
-The main website views include the homepage, product catalog, and product detail page.
+Tampilan utama website meliputi halaman beranda, katalog produk, dan detail produk.
 
 #### `routes/`
 
-Contains route definitions for the application.
+Berisi definisi rute aplikasi.
 
-`routes/web.php` defines the website's HTTP endpoints and connects them to the corresponding views or controllers.
+File `routes/web.php` digunakan untuk menentukan endpoint HTTP dan menghubungkannya dengan tampilan atau controller yang sesuai.
 
 #### `storage/`
 
-Contains generated application files, logs, cached files, and other runtime data managed by Laravel.
+Digunakan untuk menyimpan file yang dihasilkan aplikasi, log, cache, dan berbagai data runtime yang dikelola Laravel.
 
 #### `vendor/`
 
-Contains Composer-installed PHP dependencies, including the Laravel framework.
+Berisi dependensi PHP yang diinstal melalui Composer, termasuk framework Laravel.
 
-This directory is generated by Composer and should not be manually edited.
+Direktori ini dibuat secara otomatis oleh Composer dan tidak disarankan untuk diedit secara manual.
 
 #### `artisan`
 
-Laravel's command-line interface entry point.
+Merupakan antarmuka command-line bawaan Laravel.
 
-Used to run migrations, start the development server, generate application keys, clear caches, and execute other framework commands.
+Digunakan untuk menjalankan migration, mengaktifkan server pengembangan, membuat application key, membersihkan cache, dan menjalankan perintah Laravel lainnya.
 
 #### `composer.json`
 
-Defines project metadata, PHP requirements, Laravel dependencies, development dependencies, autoloading, and Composer scripts.
+Berisi informasi proyek, persyaratan PHP, dependensi Laravel, dependensi pengembangan, konfigurasi autoload, serta script Composer.
 
 #### `composer.lock`
 
-Locks the exact dependency versions installed for the project to help maintain consistent environments.
+Menyimpan versi pasti dari dependensi yang digunakan proyek agar lingkungan instalasi tetap konsisten.
 
 #### `.env.example`
 
-Provides the example environment configuration used when setting up a new installation.
+Berisi contoh konfigurasi environment yang digunakan sebagai acuan ketika melakukan instalasi baru.
 
 #### `.env`
 
-Contains local environment variables, application keys, and database connection settings.
+Menyimpan variabel environment lokal, application key, serta konfigurasi koneksi database.
 
-This file should not be committed with private credentials.
+File ini tidak boleh diunggah ke repository publik apabila berisi informasi sensitif.
 
 ---
 
-## Application Architecture
+## Arsitektur Aplikasi
 
-EL-zard follows Laravel's request and response lifecycle.
+EL-zard menggunakan siklus request dan response standar Laravel.
 
-The general application flow is:
+Alur umum aplikasi:
 
 ```mermaid
 flowchart TD
-    A["Visitor Opens Website"] --> B["Laravel Application"]
+    A["Pengunjung Membuka Website"] --> B["Aplikasi Laravel"]
     B --> C["routes/web.php"]
-    C --> D{"Requested Route"}
-    D -->|"GET /"| E["home Blade View"]
-    D -->|"GET /produk"| F["produk Blade View"]
-    D -->|"GET /produk-detail"| G["produk-detail Blade View"]
+    C --> D{"Rute yang Diminta"}
+    D -->|"GET /"| E["Tampilan home"]
+    D -->|"GET /produk"| F["Tampilan produk"]
+    D -->|"GET /produk-detail"| G["Tampilan produk-detail"]
     D -->|"POST /kontak"| H["ContactController"]
-    H --> I["Request Validation"]
+    H --> I["Validasi Request"]
     I --> J["ContactMessage Model"]
     J --> K[("Database")]
-    K --> L["Redirect with Success Message"]
-    E --> M["HTML Response"]
+    K --> L["Redirect dengan Pesan Berhasil"]
+    E --> M["Respons HTML"]
     F --> M
     G --> M
     L --> M
 ```
 
-### Request Lifecycle
+### Siklus Request Aplikasi
 
-1. A visitor accesses a URL through a web browser.
-2. Laravel receives the HTTP request.
-3. The routing system checks `routes/web.php`.
-4. Laravel identifies the matching route.
-5. The route either returns a Blade view or invokes a controller.
-6. The application processes the request.
-7. Laravel returns the appropriate response to the visitor.
+1. Pengunjung mengakses URL melalui browser.
+2. Laravel menerima HTTP request.
+3. Sistem routing memeriksa file `routes/web.php`.
+4. Laravel mencari rute yang sesuai dengan request.
+5. Rute akan menampilkan Blade view atau menjalankan controller.
+6. Aplikasi memproses request sesuai kebutuhan.
+7. Laravel mengirimkan response yang sesuai kepada pengunjung.
 
-### Contact Form Processing
+### Alur Pemrosesan Formulir Kontak
 
-The contact form follows a dedicated backend workflow:
+Formulir kontak memiliki alur backend tersendiri:
 
-1. The visitor fills out the contact form.
-2. The browser sends a POST request to `/kontak`.
-3. Laravel routes the request to `ContactController`.
-4. The controller validates the submitted information.
-5. The `ContactMessage` model stores the validated data.
-6. Laravel redirects the visitor to the homepage.
-7. A success message is displayed.
+1. Pengunjung mengisi formulir kontak.
+2. Browser mengirimkan POST request ke `/kontak`.
+3. Laravel meneruskan request ke `ContactController`.
+4. Controller memvalidasi seluruh data yang dikirim.
+5. Model `ContactMessage` menyimpan data yang telah divalidasi.
+6. Laravel mengarahkan kembali pengunjung ke halaman beranda.
+7. Notifikasi keberhasilan ditampilkan kepada pengunjung.
 
 ---
 
-## Route Documentation
+## Dokumentasi Rute
 
-The application's web routes are defined in:
+Seluruh rute aplikasi didefinisikan dalam file:
 
 ```text
 routes/web.php
 ```
 
-Current routes:
+Daftar rute yang tersedia:
 
-| Method | URI | Name | Description |
+| Method | URI | Nama Rute | Keterangan |
 |---|---|---|---|
-| GET | `/` | `home` | Company homepage |
-| GET | `/produk` | `produk.index` | Product catalog |
-| GET | `/produk-detail` | `produk.detail` | Product details |
-| POST | `/kontak` | `contact.store` | Submit contact form |
+| GET | `/` | `home` | Halaman beranda perusahaan |
+| GET | `/produk` | `produk.index` | Halaman katalog produk |
+| GET | `/produk-detail` | `produk.detail` | Halaman detail produk |
+| POST | `/kontak` | `contact.store` | Mengirim formulir kontak |
 
-### Route Implementation
+### Implementasi Rute
 
 ```php
 use Illuminate\Support\Facades\Route;
@@ -339,19 +339,21 @@ Route::post('/kontak', [ContactController::class, 'store'])
 
 ---
 
-## Contact Message System
+## Sistem Pesan Kontak
 
-The contact message functionality is implemented using Laravel controllers and Eloquent models.
+Fitur pesan kontak diimplementasikan menggunakan controller dan model Eloquent Laravel.
 
 ### Controller
 
-File:
+Lokasi file:
 
 ```text
 app/Http/Controllers/ContactController.php
 ```
 
-The controller validates the incoming request:
+Controller bertugas memvalidasi data yang diterima dari formulir.
+
+Contoh validasi:
 
 ```php
 $validated = $request->validate([
@@ -363,7 +365,7 @@ $validated = $request->validate([
 ]);
 ```
 
-After validation, the data is stored using:
+Setelah proses validasi berhasil, data disimpan menggunakan:
 
 ```php
 ContactMessage::create($validated);
@@ -371,13 +373,13 @@ ContactMessage::create($validated);
 
 ### Model
 
-File:
+Lokasi file:
 
 ```text
 app/Models/ContactMessage.php
 ```
 
-The model defines the fields that can be mass-assigned:
+Model menentukan kolom yang dapat diisi menggunakan mass assignment:
 
 ```php
 protected $fillable = [
@@ -389,54 +391,54 @@ protected $fillable = [
 ];
 ```
 
-### Database Table
+### Struktur Tabel Database
 
-The contact message system uses the following logical data structure:
+Sistem pesan kontak menggunakan struktur data berikut:
 
-| Column | Description |
+| Kolom | Keterangan |
 |---|---|
-| `id` | Unique record identifier |
-| `name` | Customer name |
-| `email` | Customer email |
-| `phone` | Customer phone number |
-| `need` | Customer requirement |
-| `message` | Inquiry message |
-| `created_at` | Record creation timestamp |
-| `updated_at` | Record update timestamp |
+| `id` | Identitas unik setiap data |
+| `name` | Nama pelanggan |
+| `email` | Alamat email pelanggan |
+| `phone` | Nomor telepon pelanggan |
+| `need` | Kebutuhan pelanggan |
+| `message` | Isi pesan atau pertanyaan |
+| `created_at` | Waktu data dibuat |
+| `updated_at` | Waktu data diperbarui |
 
-The table is managed through Laravel database migrations.
+Tabel tersebut dikelola menggunakan sistem database migration Laravel.
 
 ---
 
-## Installation Guide
+## Panduan Instalasi
 
-This section explains how to install and run EL-zard on a local development environment.
+Bagian ini menjelaskan langkah-langkah instalasi dan menjalankan EL-zard pada lingkungan pengembangan lokal.
 
 ### 1. Clone Repository
 
-Open your terminal and execute:
+Buka terminal, kemudian jalankan:
 
 ```bash
 git clone https://github.com/BIBzzDev/EL-zard.git
 ```
 
-Move into the project directory:
+Masuk ke direktori proyek:
 
 ```bash
 cd EL-zard
 ```
 
-### 2. Install Dependencies
+### 2. Instal Dependensi
 
-Install the Laravel and PHP dependencies:
+Instal seluruh dependensi Laravel dan PHP menggunakan:
 
 ```bash
 composer install
 ```
 
-Composer will download the dependencies defined in `composer.lock`.
+Composer akan mengunduh dependensi sesuai versi yang tercatat di `composer.lock`.
 
-### 3. Create Environment File
+### 3. Membuat File Environment
 
 Windows CMD:
 
@@ -450,101 +452,101 @@ PowerShell:
 Copy-Item .env.example .env
 ```
 
-Linux or macOS:
+Linux atau macOS:
 
 ```bash
 cp .env.example .env
 ```
 
-### 4. Create SQLite Database
+### 4. Membuat Database SQLite
 
-The default configuration uses SQLite.
+Konfigurasi bawaan menggunakan SQLite.
 
-For Windows CMD:
+Windows CMD:
 
 ```cmd
 type nul > database\database.sqlite
 ```
 
-For PowerShell:
+PowerShell:
 
 ```powershell
 New-Item -ItemType File -Path database/database.sqlite -Force
 ```
 
-For Linux or macOS:
+Linux atau macOS:
 
 ```bash
 touch database/database.sqlite
 ```
 
-### 5. Generate Application Key
+### 5. Membuat Application Key
 
-Run:
+Jalankan perintah:
 
 ```bash
 php artisan key:generate
 ```
 
-Laravel will generate the application key and save it in `.env`.
+Laravel akan membuat application key dan menyimpannya ke dalam file `.env`.
 
-### 6. Run Database Migrations
+### 6. Menjalankan Database Migration
 
-Execute:
+Jalankan:
 
 ```bash
 php artisan migrate
 ```
 
-This creates the database tables defined by the project's migrations.
+Perintah ini akan membuat tabel database berdasarkan migration yang tersedia di proyek.
 
-### 7. Start Development Server
+### 7. Menjalankan Development Server
 
-Run:
+Jalankan:
 
 ```bash
 php artisan serve
 ```
 
-The application will be available at:
+Aplikasi dapat diakses melalui alamat:
 
 ```text
 http://127.0.0.1:8000
 ```
 
-Open the URL in your browser.
+Buka alamat tersebut melalui browser untuk melihat website.
 
 ---
 
-## Running with Windows and XAMPP
+## Menjalankan Proyek Menggunakan Windows dan XAMPP
 
-EL-zard can be developed using XAMPP on Windows.
+EL-zard dapat dikembangkan menggunakan XAMPP pada sistem operasi Windows.
 
-### Installation Location
+### Lokasi Instalasi
 
-Place the project inside:
+Letakkan folder proyek di:
 
 ```text
 C:\xampp\htdocs\EL-zard
 ```
 
-Open CMD or PowerShell in the project directory.
+Buka CMD atau PowerShell dari direktori proyek.
 
-Make sure PHP and Composer are accessible from your terminal.
+Pastikan PHP dan Composer sudah dapat diakses melalui terminal.
 
-Check PHP:
+Periksa versi PHP:
 
 ```bash
 php -v
 ```
 
-Check Composer:
+Periksa versi Composer:
 
 ```bash
 composer -V
 ```
 
-Then follow the installation steps:
+Selanjutnya, ikuti langkah instalasi berikut:
 
 ```bash
 composer install
@@ -554,63 +556,65 @@ composer install
 copy .env.example .env
 ```
 
-Create the SQLite database:
+Buat database SQLite:
 
 ```bash
 type nul > database\database.sqlite
 ```
 
-Generate the application key:
+Buat application key:
 
 ```bash
 php artisan key:generate
 ```
 
-Run migrations:
+Jalankan migration:
 
 ```bash
 php artisan migrate
 ```
 
-Start the application:
+Jalankan aplikasi:
 
 ```bash
 php artisan serve
 ```
 
-You can access the website at:
+Website dapat diakses melalui:
 
 ```text
 http://127.0.0.1:8000
 ```
 
-When using `php artisan serve`, you do not need to start Apache through the XAMPP Control Panel for this development server. MySQL is also not required when the application uses SQLite.
+Ketika menggunakan `php artisan serve`, Apache tidak perlu dijalankan melalui XAMPP Control Panel karena Laravel menggunakan development server sendiri.
+
+MySQL juga tidak wajib dijalankan apabila aplikasi menggunakan SQLite.
 
 ---
 
-## Database Configuration
+## Konfigurasi Database
 
-### Default SQLite Configuration
+### Konfigurasi SQLite (Bawaan)
 
-The default `.env.example` uses:
+File `.env.example` secara default menggunakan:
 
 ```env
 DB_CONNECTION=sqlite
 ```
 
-The database file is expected at:
+File database diharapkan berada di:
 
 ```text
 database/database.sqlite
 ```
 
-Make sure the file exists before running migrations.
+Pastikan file tersebut sudah tersedia sebelum menjalankan migration.
 
-### Using MySQL Instead
+### Menggunakan MySQL
 
-If you prefer MySQL, create a database first using phpMyAdmin or the MySQL command line.
+Jika ingin menggunakan MySQL, buat database terlebih dahulu melalui phpMyAdmin atau command line MySQL.
 
-Then update your `.env`:
+Kemudian ubah konfigurasi `.env`:
 
 ```env
 DB_CONNECTION=mysql
@@ -621,9 +625,9 @@ DB_USERNAME=root
 DB_PASSWORD=
 ```
 
-Use the credentials configured in your local MySQL installation.
+Sesuaikan username dan password dengan konfigurasi MySQL lokal.
 
-After updating the database configuration, execute:
+Setelah konfigurasi diperbarui, jalankan:
 
 ```bash
 php artisan config:clear
@@ -632,33 +636,33 @@ php artisan migrate
 
 ---
 
-## Useful Artisan Commands
+## Perintah Artisan yang Berguna
 
-Laravel provides several commands for application development and maintenance.
+Laravel menyediakan berbagai perintah Artisan untuk membantu proses pengembangan dan pemeliharaan aplikasi.
 
-| Command | Purpose |
+| Perintah | Fungsi |
 |---|---|
-| `php artisan serve` | Start local development server |
-| `php artisan migrate` | Run database migrations |
-| `php artisan migrate:status` | Check migration status |
-| `php artisan migrate:rollback` | Roll back the latest migration batch |
-| `php artisan route:list` | Display registered routes |
-| `php artisan config:clear` | Clear configuration cache |
-| `php artisan cache:clear` | Clear application cache |
-| `php artisan view:clear` | Clear compiled Blade views |
-| `php artisan optimize:clear` | Clear Laravel optimization caches |
-| `php artisan key:generate` | Generate application encryption key |
+| `php artisan serve` | Menjalankan server lokal |
+| `php artisan migrate` | Menjalankan database migration |
+| `php artisan migrate:status` | Memeriksa status migration |
+| `php artisan migrate:rollback` | Membatalkan batch migration terakhir |
+| `php artisan route:list` | Menampilkan seluruh rute aplikasi |
+| `php artisan config:clear` | Membersihkan cache konfigurasi |
+| `php artisan cache:clear` | Membersihkan cache aplikasi |
+| `php artisan view:clear` | Membersihkan cache Blade |
+| `php artisan optimize:clear` | Membersihkan seluruh cache optimasi Laravel |
+| `php artisan key:generate` | Membuat application encryption key |
 
 ---
 
-## Environment Configuration
+## Konfigurasi Environment
 
-The application environment is configured through `.env`.
+Konfigurasi lingkungan aplikasi dikelola melalui file `.env`.
 
-Example configuration:
+Contoh konfigurasi:
 
 ```env
-APP_NAME="PT Jagat Digital Indonesia"
+APP_NAME="EL-zard Digital"
 APP_ENV=local
 APP_KEY=
 APP_DEBUG=true
@@ -678,106 +682,108 @@ CACHE_STORE=file
 QUEUE_CONNECTION=sync
 ```
 
-### Important Environment Notes
+### Penjelasan Konfigurasi
 
-- `APP_NAME` defines the application name.
-- `APP_ENV` defines the current environment.
-- `APP_KEY` is used for application encryption.
-- `APP_DEBUG` enables detailed error information during development.
-- `APP_URL` defines the application's base URL.
-- `DB_CONNECTION` determines which database driver is used.
-- `SESSION_DRIVER` defines session storage.
-- `CACHE_STORE` defines the cache storage mechanism.
+- `APP_NAME` menentukan nama aplikasi.
+- `APP_ENV` menentukan lingkungan aplikasi.
+- `APP_KEY` digunakan untuk kebutuhan enkripsi aplikasi.
+- `APP_DEBUG` mengaktifkan informasi error secara detail selama pengembangan.
+- `APP_URL` menentukan alamat utama aplikasi.
+- `DB_CONNECTION` menentukan jenis database yang digunakan.
+- `SESSION_DRIVER` menentukan metode penyimpanan session.
+- `CACHE_STORE` menentukan metode penyimpanan cache.
 
-For production deployment, use appropriate environment values, disable debug mode, and never expose sensitive environment credentials.
+Untuk deployment ke lingkungan production, gunakan konfigurasi yang sesuai, nonaktifkan mode debug, dan jangan pernah membagikan informasi environment yang bersifat rahasia.
 
 ---
 
-## Development Notes
+## Catatan Pengembangan
 
-Some values in the original website are examples and should be updated before production use.
+Beberapa informasi pada website versi awal masih menggunakan data contoh dan perlu diperbarui sebelum digunakan secara production.
 
-### WhatsApp Contact Number
+### Nomor WhatsApp
 
-The WhatsApp number in the JavaScript source is currently an example:
+Nomor WhatsApp pada kode JavaScript saat ini masih menggunakan nomor contoh:
 
 ```text
 6280000000000
 ```
 
-Replace it with the actual business WhatsApp number before publishing the website.
+Ganti nomor tersebut dengan nomor WhatsApp resmi EL-zard Digital sebelum website dipublikasikan.
 
-### Product Pricing
+### Harga Produk
 
-Product prices from the original source are example values.
+Harga produk yang berasal dari website versi awal masih menggunakan nilai contoh.
 
-Review and update all product prices before using the website commercially.
+Periksa dan sesuaikan seluruh harga produk sebelum digunakan untuk keperluan komersial.
 
-### External Resources
+### Resource Eksternal
 
-Some animations, fonts, or icons may depend on external resources.
+Beberapa animasi, font, atau ikon mungkin menggunakan resource eksternal.
 
-An internet connection may be required for those resources to load correctly.
+Koneksi internet dapat diperlukan agar resource tersebut dapat dimuat dengan benar.
 
-### Contact Form
+### Formulir Kontak
 
-The contact form stores submitted messages in the database. Ensure the database is configured and migrations have been executed before testing the form.
+Formulir kontak menyimpan setiap pesan yang dikirim ke database.
+
+Pastikan konfigurasi database sudah benar dan seluruh migration telah dijalankan sebelum menguji fitur tersebut.
 
 ---
 
-## Testing
+## Pengujian
 
-The project includes PHPUnit as a development dependency.
+Proyek ini menggunakan PHPUnit sebagai dependensi untuk kebutuhan pengujian.
 
-Run the available test suite with:
+Jalankan seluruh pengujian yang tersedia menggunakan:
 
 ```bash
 php artisan test
 ```
 
-Alternatively:
+Alternatif lainnya:
 
 ```bash
 vendor/bin/phpunit
 ```
 
-Use these commands to execute the project's automated tests.
+Kedua perintah tersebut digunakan untuk menjalankan pengujian otomatis pada proyek.
 
 ---
 
-## Security Considerations
+## Pertimbangan Keamanan
 
-Before deploying EL-zard to a production environment:
+Sebelum melakukan deployment EL-zard ke lingkungan production, pastikan beberapa hal berikut:
 
-- Set `APP_ENV=production`.
-- Set `APP_DEBUG=false`.
-- Use a secure and private `APP_KEY`.
-- Configure the correct production database credentials.
-- Do not expose `.env` or other sensitive files.
-- Keep Composer dependencies updated.
-- Use HTTPS for the production website.
-- Verify that contact form validation and CSRF protection remain enabled.
-- Back up the database regularly.
+- Atur `APP_ENV=production`.
+- Atur `APP_DEBUG=false`.
+- Gunakan `APP_KEY` yang aman dan bersifat rahasia.
+- Konfigurasikan kredensial database production dengan benar.
+- Jangan mengekspos file `.env` atau file sensitif lainnya.
+- Perbarui dependensi Composer secara berkala.
+- Gunakan HTTPS pada website production.
+- Pastikan validasi formulir kontak dan perlindungan CSRF tetap aktif.
+- Lakukan pencadangan database secara berkala.
 
-Never upload real credentials, private keys, or production database passwords to a public repository.
+Jangan pernah mengunggah kredensial asli, private key, atau password database production ke repository publik.
 
 ---
 
-## Future Development
+## Pengembangan Selanjutnya
 
-Potential improvements for future versions include:
+Beberapa pengembangan yang berpotensi ditambahkan pada versi berikutnya:
 
-- Dedicated product management system.
-- Dynamic product catalog backed by a database.
-- Product administration dashboard.
-- Contact message management dashboard.
-- Email notifications for new inquiries.
-- Improved product search and filtering.
-- Better SEO and metadata management.
-- Production deployment configuration.
-- More comprehensive automated tests.
+- Sistem manajemen produk khusus.
+- Katalog produk dinamis yang terintegrasi dengan database.
+- Dashboard administrator untuk mengelola produk.
+- Dashboard pengelolaan pesan pelanggan.
+- Notifikasi email ketika ada pesan baru.
+- Fitur pencarian dan penyaringan produk.
+- Peningkatan SEO dan pengelolaan metadata.
+- Konfigurasi deployment production.
+- Pengujian otomatis yang lebih menyeluruh.
 
-These are potential development directions and are not claims that the features are already implemented.
+Seluruh fitur di atas merupakan rencana pengembangan dan bukan klaim bahwa fitur tersebut sudah tersedia pada versi saat ini.
 
 ---
 
@@ -787,7 +793,7 @@ GitHub:
 
 https://github.com/BIBzzDev/EL-zard
 
-Clone URL:
+Clone Repository:
 
 ```bash
 git clone https://github.com/BIBzzDev/EL-zard.git
@@ -795,16 +801,12 @@ git clone https://github.com/BIBzzDev/EL-zard.git
 
 ---
 
-## Author
+## Pengembang
 
 **BIBzzDev**
 
 GitHub: https://github.com/BIBzzDev
 
-Project: PT Jagat Digital Indonesia
+Proyek: EL-zard Digital
 
 ---
-
-## License
-
-The Composer project metadata declares the MIT license. Refer to the repository's actual license file and distribution terms when reusing or redistributing the project.
