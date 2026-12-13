@@ -1,0 +1,291 @@
+/* ===== PRODUK PAGE ===== */
+.produk-page .navbar{background:var(--nav);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border-bottom:1px solid var(--line)}
+
+.produk-hero{
+  position:relative;
+  padding:160px 0 70px;
+  overflow:hidden;
+}
+.produk-hero .orb-a{width:420px;height:420px;right:-100px;top:0;background:rgba(105,90,255,.14)}
+.produk-hero .orb-b{width:320px;height:320px;left:-120px;bottom:-80px;background:rgba(42,160,255,.1)}
+.produk-hero-content{position:relative;z-index:2;max-width:820px}
+.back-link{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  font-size:12px;
+  color:var(--muted);
+  margin-bottom:28px;
+  transition:.3s;
+}
+.back-link:hover{color:var(--text);gap:12px}
+.produk-hero h1{
+  font-family:Manrope;
+  font-size:clamp(42px,7vw,78px);
+  line-height:.95;
+  letter-spacing:-.06em;
+  margin:18px 0 22px;
+  font-weight:800;
+}
+.produk-hero h1 em{font-style:normal;color:var(--muted)}
+.produk-hero p{
+  max-width:520px;
+  color:var(--muted);
+  font-size:15px;
+  line-height:1.8;
+  margin-bottom:36px;
+}
+
+.produk-filter{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+}
+.filter-btn{
+  padding:10px 18px;
+  border-radius:999px;
+  border:1px solid var(--line);
+  background:transparent;
+  color:var(--muted);
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:.02em;
+  transition:all .35s cubic-bezier(.2,.8,.2,1);
+}
+.filter-btn:hover{
+  color:var(--text);
+  border-color:color-mix(in srgb,var(--text) 30%,transparent);
+}
+.filter-btn.active{
+  background:var(--text);
+  color:var(--bg);
+  border-color:var(--text);
+  box-shadow:0 10px 30px var(--glow);
+}
+
+/* Grid */
+.produk-catalog{padding-top:40px;padding-bottom:100px}
+.produk-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:28px;
+}
+
+.produk-card{
+  border:1px solid var(--line);
+  border-radius:28px;
+  overflow:hidden;
+  background:var(--surface);
+  backdrop-filter:blur(18px);
+  transition:transform .55s cubic-bezier(.2,.8,.2,1),box-shadow .5s,border-color .4s;
+  display:flex;
+  flex-direction:column;
+  will-change:transform;
+}
+.produk-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 40px 80px rgba(20,30,60,.12);
+  border-color:color-mix(in srgb,var(--accent) 35%,var(--line));
+}
+[data-theme="dark"] .produk-card:hover{
+  box-shadow:0 40px 90px rgba(0,0,0,.45);
+}
+
+.produk-card-media{
+  position:relative;
+  aspect-ratio:16/10;
+  overflow:hidden;
+  background:var(--surface-solid);
+}
+.produk-card-media img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:top center;
+  transition:transform 1s cubic-bezier(.2,.8,.2,1);
+}
+.produk-card:hover .produk-card-media img{
+  transform:scale(1.08);
+}
+.produk-card-badge{
+  position:absolute;
+  top:16px;
+  left:16px;
+  padding:6px 12px;
+  border-radius:999px;
+  background:rgba(0,0,0,.55);
+  backdrop-filter:blur(10px);
+  color:#fff;
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  z-index:2;
+}
+.produk-card-overlay{
+  position:absolute;
+  inset:0;
+  background:linear-gradient(to top,rgba(5,7,13,.78),transparent 55%);
+  display:flex;
+  align-items:flex-end;
+  justify-content:center;
+  gap:8px;
+  padding-bottom:22px;
+  opacity:0;
+  transition:opacity .4s;
+  text-decoration:none;
+  z-index:3;
+}
+.produk-card:hover .produk-card-overlay{opacity:1}
+.produk-card-overlay span{
+  color:#fff;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:.04em;
+  padding:8px 14px;
+  border:1px solid rgba(255,255,255,.3);
+  border-radius:999px;
+  backdrop-filter:blur(8px);
+  transition:background .3s,border-color .3s;
+}
+.produk-card-overlay i{
+  color:#fff;
+  font-size:16px;
+  width:34px;height:34px;
+  border:1px solid rgba(255,255,255,.3);
+  border-radius:50%;
+  display:grid;place-items:center;
+  backdrop-filter:blur(8px);
+  transition:transform .35s,background .3s;
+}
+.produk-card-overlay:hover span{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.5)}
+.produk-card-overlay:hover i{transform:translate(2px,-2px);background:rgba(255,255,255,.12)}
+
+.produk-card-body{
+  padding:22px 22px 24px;
+  display:flex;
+  flex-direction:column;
+  flex:1;
+}
+.produk-card-meta{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:12px;
+}
+.produk-card-no{
+  font-size:11px;
+  color:var(--muted);
+  letter-spacing:.12em;
+  font-weight:700;
+}
+.produk-card-tag{
+  font-size:10px;
+  color:var(--accent);
+  font-weight:600;
+  letter-spacing:.04em;
+}
+.produk-card-body h3{
+  font-family:Manrope;
+  font-size:20px;
+  font-weight:700;
+  letter-spacing:-.03em;
+  margin-bottom:10px;
+  line-height:1.25;
+}
+.produk-card-body p{
+  font-size:13px;
+  line-height:1.7;
+  color:var(--muted);
+  margin-bottom:22px;
+  flex:1;
+}
+
+.produk-card-footer{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+  padding-top:16px;
+  border-top:1px solid var(--line);
+}
+.produk-price small{
+  display:block;
+  font-size:10px;
+  color:var(--muted);
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  margin-bottom:2px;
+}
+.produk-price strong{
+  font-family:Manrope;
+  font-size:16px;
+  font-weight:700;
+  letter-spacing:-.02em;
+}
+.btn-order{
+  min-height:42px;
+  padding:0 16px;
+  font-size:11px;
+  gap:8px;
+  background:var(--text);
+  color:var(--bg);
+  white-space:nowrap;
+}
+.btn-order i{font-size:15px}
+.btn-order:hover{
+  box-shadow:0 12px 32px var(--glow);
+}
+
+/* CTA */
+.produk-cta{padding-top:20px;padding-bottom:120px}
+.produk-cta-box{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:40px;
+  padding:48px 52px;
+  border-radius:32px;
+  border:1px solid var(--line);
+  background:var(--surface);
+  backdrop-filter:blur(20px);
+  position:relative;
+  overflow:hidden;
+}
+.produk-cta-box::before{
+  content:"";
+  position:absolute;
+  width:300px;
+  height:300px;
+  right:-80px;
+  top:-100px;
+  background:radial-gradient(circle,var(--glow),transparent 70%);
+  pointer-events:none;
+}
+.produk-cta-box h2{
+  font-family:Manrope;
+  font-size:clamp(28px,4vw,42px);
+  line-height:1.05;
+  letter-spacing:-.04em;
+  margin-top:12px;
+  font-weight:800;
+}
+.produk-cta-box h2 em{font-style:normal;color:var(--muted)}
+
+/* Filter hide animation */
+.produk-card.is-hidden{
+  display:none;
+}
+
+/* Responsive */
+@media (max-width:1100px){
+  .produk-grid{grid-template-columns:repeat(2,1fr);gap:22px}
+}
+@media (max-width:700px){
+  .produk-hero{padding:130px 0 50px}
+  .produk-grid{grid-template-columns:1fr;gap:20px}
+  .produk-card-footer{flex-direction:column;align-items:stretch}
+  .btn-order{width:100%;justify-content:center}
+  .produk-cta-box{flex-direction:column;align-items:flex-start;padding:32px 28px;gap:28px}
+  .filter-btn{padding:9px 14px;font-size:11px}
+}
