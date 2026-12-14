@@ -1,9 +1,9 @@
-<?php
 
-use Illuminate\Support\Str;
+<?php
 
 return [
     'default' => env('DB_CONNECTION', 'sqlite'),
+
     'connections' => [
         'sqlite' => [
             'driver' => 'sqlite',
@@ -15,6 +15,7 @@ return [
             'journal_mode' => null,
             'synchronous' => null,
         ],
+
         'mysql' => [
             'driver' => 'mysql',
             'url' => env('DB_URL'),
@@ -30,9 +31,14 @@ return [
             'prefix_indexes' => true,
             'strict' => true,
             'engine' => null,
-            'options' => extension_loaded('pdo_mysql') ? array_filter([PDO::MYSQL_ATTR_SSL_CA => env('MYSQL_ATTR_SSL_CA')]) : [],
+            'options' => [],
         ],
     ],
-    'migrations' => ['table' => 'migrations', 'update_date_on_publish' => true],
+
+    'migrations' => [
+        'table' => 'migrations',
+        'update_date_on_publish' => true,
+    ],
+
     'redis' => [],
 ];
